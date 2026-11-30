@@ -68,6 +68,8 @@ export const site = {
   promo: {
     active: true,
     percent: 30,
+    // Bandeau défilant tout en haut du site : passer `showBanner` à true pour le réafficher (texte ci-dessous).
+    showBanner: false,
     banner: 'Offre Black Friday — −30 % sur toutes les offres et tous les services',
   },
   // Pop-up d'information sur la formation en direct — désactivé (formation retirée du site).

@@ -1,6 +1,6 @@
 import { site } from '@/data/site';
 import { formatPrice } from '@/data/offers';
-import { compareAtPrice, promoActive, promoPercent } from '@/lib/promo';
+import { compareAtPrice, promoActive, promoBannerActive, promoPercent } from '@/lib/promo';
 
 /** Prix barré, à placer à côté du prix payé. N'affiche rien si la promotion est désactivée. */
 export function WasPrice({ price, className = '' }: { price: number; className?: string }) {
@@ -25,7 +25,7 @@ export function PromoBadge({ className = '' }: { className?: string }) {
 
 /** Bandeau défilant en haut du site (dans la barre de navigation). */
 export function PromoBanner() {
-  if (!promoActive) return null;
+  if (!promoBannerActive) return null;
   const items = Array.from({ length: 6 }, () => site.promo.banner);
   return (
     <div className="relative flex h-8 items-center overflow-hidden bg-espresso text-white-warm" role="region" aria-label="Promotion en cours">

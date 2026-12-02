@@ -17,7 +17,7 @@ export function HomePage({ started }: { started: boolean }) {
   useSeo({
     title: 'Leslie Cosmétique',
     description:
-      'Formations et coachings en cosmétique naturelle : apprenez à formuler vos soins capillaires et cosmétiques, et lancez votre marque avec Leslie Djoman.',
+      'Formations et coachings en cosmétique naturelle : apprenez à formuler vos soins capillaires et cosmétiques, et lancez votre marque avec Leslie.',
     path: '/',
     image: '/og-image.webp',
   });

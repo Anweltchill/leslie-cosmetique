@@ -17,7 +17,7 @@ export function AboutPage() {
   useSeo({
     title: 'À propos',
     description:
-      'Leslie Djoman, formulatrice en cosmétique naturelle et formatrice. Découvrez son parcours et son approche : science, sensorialité et autonomie.',
+      'Leslie, formulatrice en cosmétique naturelle et formatrice. Découvrez son parcours et son approche : science, sensorialité et autonomie.',
     path: '/a-propos',
   });
 
@@ -60,7 +60,7 @@ export function AboutPage() {
           <div ref={imgRef} className="relative mx-auto w-full max-w-[380px] md:sticky md:top-28">
             <img
               src="/leslie-laboratoire.webp"
-              alt="Leslie Djoman souriante en blouse de laboratoire, versant une préparation dorée dans une casserole"
+              alt="Leslie souriante en blouse de laboratoire, versant une préparation dorée dans une casserole"
               loading="eager"
               decoding="async"
               className="aspect-[4/5] w-full rounded-[22px] object-cover"

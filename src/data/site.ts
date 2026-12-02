@@ -38,7 +38,8 @@ export const site = {
   // Opérateurs affichés dans la fenêtre de paiement (à titre indicatif)
   mobileMoney: ['Orange Money', 'MTN MoMo', 'Wave', 'Moov Money', 'Airtel Money', 'M-Pesa', 'Free Money', 'Autre opérateur'],
   name: 'Leslie Cosmétique',
-  founder: 'Leslie Djoman',
+  // Prénom seul : le nom de famille ne doit apparaître nulle part sur le site.
+  founder: 'Leslie',
   monogram: 'LC',
   // {{NOM_DOMAINE}} — sous-domaine provisoire (à changer si un domaine dédié est acheté, ainsi que public/sitemap.xml et public/robots.txt)
   url: 'https://leslie.phoenixpro.fr',

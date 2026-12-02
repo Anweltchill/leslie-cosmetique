@@ -36,7 +36,7 @@ export function AboutTeaser() {
         <div ref={imgWrap} className="relative mx-auto w-full max-w-[420px] md:max-w-none">
           <img
             src="/leslie-laboratoire.webp"
-            alt="Leslie Djoman souriante en blouse de laboratoire, versant une préparation dorée dans une casserole"
+            alt="Leslie souriante en blouse de laboratoire, versant une préparation dorée dans une casserole"
             loading="lazy"
             decoding="async"
             className="aspect-[4/5] w-full rounded-[22px] object-cover shadow-[0_40px_80px_-40px_rgba(58,42,34,0.6)]"

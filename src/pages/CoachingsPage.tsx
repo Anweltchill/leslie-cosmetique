@@ -17,7 +17,7 @@ export function CoachingsPage() {
   useSeo({
     title: 'Coachings',
     description:
-      'Coachings individuels avec Leslie Djoman : coaching formulation (60 €, 1 h), consultation lancement de marque (79 €, 1 h) et audit d’orientation (30 €, 30 min).',
+      'Coachings individuels avec Leslie : coaching formulation (60 €, 1 h), consultation lancement de marque (79 €, 1 h) et audit d’orientation (30 €, 30 min).',
     path: '/coachings',
   });
 

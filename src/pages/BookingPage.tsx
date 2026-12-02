@@ -53,7 +53,7 @@ export function BookingPage({ slug }: { slug?: string }) {
 
   useSeo({
     title: 'Réserver un appel',
-    description: 'Choisissez votre coaching, votre date et votre heure : réservez votre appel visio d’une heure avec Leslie Djoman.',
+    description: 'Choisissez votre coaching, votre date et votre heure : réservez votre appel visio d’une heure avec Leslie.',
     path: '/reserver',
   });
 
